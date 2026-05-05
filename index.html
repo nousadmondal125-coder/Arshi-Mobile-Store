@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arshi Mobile Store</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0a0a0a;
+    color: white;
+    text-align: center;
+}
+
+header {
+    background: linear-gradient(90deg, #ff0000, #0044ff);
+    padding: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.sub {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: #1a1a1a;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.buttons {
+    display: none;
+    margin-top: 10px;
+}
+
+.btn {
+    display: block;
+    margin: 8px auto;
+    padding: 12px;
+    width: 85%;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.whatsapp {
+    background: #25D366;
+    color: white;
+}
+
+.call {
+    background: #0044ff;
+    color: white;
+}
+
+/* Floating WhatsApp Button */
+.floating {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 24px;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+}
+</style>
+
+<script>
+function toggleOptions(id) {
+    let el = document.getElementById(id);
+    el.style.display = el.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+Arshi Mobile Store<br>
+<span class="sub">Jio Distributor</span>
+</header>
+
+<div class="container">
+
+<!-- MNP -->
+<div class="card" onclick="toggleOptions('mnp')">
+<div class="icon">📲</div>
+MNP (Airtel/VI ➝ Jio)
+<div class="buttons" id="mnp">
+<a href="https://wa.me/919800104258?text=Hello%2C%20I%20want%20to%20port%20my%20number%20to%20Jio%20(MNP).">
+<button class="btn whatsapp">WhatsApp</button>
+</a>
+<a href="tel:9800104258">
+<button class="btn call">Call</button>
+</a>
+</div>
+</div>
+
+<!-- New SIM -->
+<div class="card" onclick="toggleOptions('sim')">
+<div class="icon">📡</div>
+New Jio SIM
+<div class="buttons" id="sim">
+<a href="https://wa.me/919800104258?text=Hello%2C%20I%20want%20a%20new%20Jio%20SIM.%20Please%20share%20details.">
+<button class="btn whatsapp">WhatsApp</button>
+</a>
+<a href="tel:9800104258">
+<button class="btn call">Call</button>
+</a>
+</div>
+</div>
+
+<!-- Jio Mobile -->
+<div class="card" onclick="toggleOptions('mobile')">
+<div class="icon">📱</div>
+Jio Mobile
+<div class="buttons" id="mobile">
+<a href="https://wa.me/919800104258?text=Hi%2C%20I%20want%20to%20buy%20Jio%20mobile.%20Please%20tell%20me%20today%27s%20offer%20and%20price.">
+<button class="btn whatsapp">WhatsApp</button>
+</a>
+<a href="tel:9800104258">
+<button class="btn call">Call</button>
+</a>
+</div>
+</div>
+
+</div>
+
+<!-- Floating WhatsApp -->
+<a class="floating" href="https://wa.me/919800104258?text=Hello%2C%20I%20got%20your%20website%20and%20need%20details.">
+💬
+</a>
+
+</body>
+</html>
